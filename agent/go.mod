@@ -4,10 +4,10 @@ go 1.27.4
 
 require (
 	github.com/aymanbagabas/go-pty v0.2.3
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
-	golang.org/x/sys v0.50.0
-	modernc.org/sqlite v1.62.0
+	golang.org/x/sys v0.51.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
